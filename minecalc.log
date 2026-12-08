@@ -1,0 +1,10 @@
+2025-09-03 14:16:43,056 - api - INFO - ================================================================================
+2025-09-03 14:16:43,074 - api - INFO - ================================================================================
+2025-09-03 14:16:43,074 - api - INFO - API ЗАПРОС:
+2025-09-03 14:16:43,090 - api - INFO -   Метод: GET
+2025-09-03 14:16:43,090 - api - INFO -   URL: https://auth.wellpro.ru/api/v1/equipmentset/954/
+2025-09-03 14:16:43,106 - api - INFO -   Заголовки: {'User-Agent': 'python-requests/2.28.1', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'JWT ***HIDDEN***'}
+2025-09-03 14:16:44,223 - api - INFO - API ОТВЕТ:
+2025-09-03 14:16:44,273 - api - INFO -   Статус: 200
+2025-09-03 14:16:44,290 - api - INFO -   Данные: {'id': 954, 'native': False, 'elements_count': 3, 'wellbore': {'id': 252, 'activate_integration': False, 'data_transfer': False, 'name': 'Основнойу', 'status': 1, 'ignore_inclinometry_validations': 1, 'ignore_calculations_validations': 1, 'resistance_coefficient_up': 1.15, 'resistance_coefficient_down': 0.85, 'current_depth': 1875.0, 'current_depth_uc': 100, 'project_depth': 1875.0, 'project_depth_uc': 100, 'altituda': 0.0, 'altituda_uc': 100, 'rotorheight': 0.0, 'rotorheight_uc': 100, 'magnetic_declination': 0.0, 'magnetic_declination_uc': 1201, 'grid_declination': 0.0, 'grid_declination_uc': 1201, 'well': 112}, 'name': 'Компоновка для роторного бурения', 'description': 'Бурение под эксплуатационный хвостовик', 'interval_number_for_use': 3, 'up_work': 0.0, 'up_work_uc': 100, 'down_work': 188.12, 'down_work_uc': 100, 'for_drilling': True, 'automatic_length_update': True, 'length': 188.12, 'length_uc': 100}
+2025-09-03 14:16:44,306 - api - INFO - ========================================================================================================================================================================================================
